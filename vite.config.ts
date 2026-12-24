@@ -10,5 +10,5 @@ export default defineConfig({
     babel({ presets: [reactCompilerPreset()] }),
     tailwindcss()
   ],
-  base: '/JotIt/'
+  base: process.env.VERCEL ? '/' : '/JotIt/',
 })
