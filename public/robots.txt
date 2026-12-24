@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jotit-now.vercel.app/sitemap.xml
