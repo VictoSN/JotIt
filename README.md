@@ -6,9 +6,6 @@ A job application tracker made with React, TypeScript, and Tailwind CSS
 2. Search capabilities through company, position, and etc.
 3. Stored in localStorage with no backend
 
-## Live Demo
-[Link](https://victosn.github.io/JotIt/)
-
 ## Live Demo (localStorage)
 [Link](https://victosn.github.io/JotIt/)
 
