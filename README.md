@@ -9,6 +9,9 @@ A job application tracker made with React, TypeScript, and Tailwind CSS
 ## Live Demo
 [Link](https://victosn.github.io/JotIt/)
 
+## Live Demo (localStorage)
+[Link](https://victosn.github.io/JotIt/)
+
 ## How it works
 The app is a single React client and all the data access goes through [src/api/application.ts](src/api/application.ts), which persists the applications to the browser's localStorage.
 
