@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react"
+import { Analytics } from "@vercel/analytics/react"
 import ApplicationList from "./components/list/ApplicationList"
 import ApplicationStatistic from "./components/statistics/ApplicationStatistic"
 import SearchBar from "./components/SearchBar"
@@ -71,6 +72,7 @@ function App() {
 
   return (
     <div className="min-h-dvh">
+      <Analytics />
       <div className="mx-auto w-full max-w-6xl px-5 py-8 sm:px-8">
         <header className="flex w-full flex-col sm:flex-row justify-between mb-8 gap-2 sm:items-center">
           <div className="flex flex-col gap-2">
